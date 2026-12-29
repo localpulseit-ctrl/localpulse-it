@@ -783,3 +783,46 @@ html{color-scheme:dark}.stage h3{font-size:clamp(1.15rem,1.8vw,1.4rem);line-heig
 .legal ol { margin: 0.4rem 0 0.8rem; padding-left: 1.2rem; }
 .legal li { margin: 0.28rem 0; }
 .page-hero .muted { margin-top: 0.85rem; }
+
+/* Staged 2026-12-29: header CTA contrast. .nav a was overriding .btn-amber text. */
+.nav a.btn-amber,
+.nav a.btn-amber:hover,
+.nav a.btn-amber:focus {
+  color: var(--amber-ink);
+}
+
+.outcome-line {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(1.45rem, 3.2vw, 2.1rem);
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--text);
+  margin: 1rem 0 0;
+  max-width: 36rem;
+}
+.fold-cta { margin-top: 1rem; }
+
+.contractor-cue {
+  color: var(--amber-2);
+  font-weight: 600;
+  font-size: 1.02rem;
+  margin: 0 0 0.7rem;
+}
+
+details.catalog-fold {
+  border: 1px solid var(--line);
+  background: var(--bg-2);
+  border-radius: var(--radius);
+  margin: 0 0 1.5rem;
+  padding: 0.35rem 1rem 0.35rem;
+}
+details.catalog-fold > summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text);
+  padding: 0.85rem 0;
+  list-style-position: outside;
+}
+details.catalog-fold[open] > summary { border-bottom: 1px solid var(--line); margin-bottom: 0.5rem; }
