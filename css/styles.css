@@ -267,6 +267,17 @@ h3 { font-size: 1.55rem; letter-spacing: 0.04em; }
   align-items: end;
 }
 
+.hero h1 .h1-brand {
+  display: block;
+  font-family: var(--body, inherit);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  line-height: 1.2;
+  color: var(--amber);
+  margin: 0 0 0.6rem;
+}
+
 .hero h1 em {
   font-style: normal;
   color: var(--amber);
